@@ -15,7 +15,7 @@ https://www.diffbot.com/dev/docs/product/
 | Param | Type | Required | Description |
 |:------|:-----|:---------|:------------|
 | url | string | Yes | Web page URL of the product to process
-| fields | string[] | No | Used to specify optional fields to be returned by the Product API.
+| fields | string[] | No | Used to specify optional fields to be returned by the Product API. See fields: https://www.diffbot.com/dev/docs/product/#fields
 | discussion | boolean | No | Pass `discussion=false` to disable automatic extraction of product reviews.
 | timeout | number | No | Sets a value in milliseconds to wait for the retrieval/fetch of content from the requested URL. The default timeout for the third-party response is 30 seconds (30000).
 | callback | string | No | Use for jsonp requests. Needed for cross-domain ajax.
