@@ -18,7 +18,7 @@ Note: `url` is optional if including plaintext POST body
 | Param | Type | Required | Description |
 |:------|:-----|:---------|:------------|
 | url | string | Yes | Web page URL of the article to process (required unless posting plain text)
-| fields | string[] | No | Used to specify optional fields to be returned by the Article API.
+| fields | string[] | No | Used to specify optional fields to be returned by the Article API. See fields: https://www.diffbot.com/dev/docs/article/#fields
 | paging | boolean | No | Pass `paging=false` to disable automatic concatenation of multiple-page articles. (By default, Diffbot will concatenate up to 20 pages of a single article.)
 | maxTags | number | No | Set the maximum number of automatically-generated tags to return. By default a maximum of ten tags will be returned.
 | tagConfidence | number | No | Set the minimum relevance score of tags to return, between 0.0 and 1.0. By default only tags with a score equal to or above 0.5 will be returned.
