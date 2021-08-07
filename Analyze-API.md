@@ -28,3 +28,4 @@ https://www.diffbot.com/dev/docs/analyze/
 | proxy | string | No |  Used to specify the IP address of a custom proxy that will be used to fetch the target page, instead of Diffbot's default IPs/proxies. (Ex: `&proxy=168.212.226.204`)
 | proxyAuth | string | No |  Used to specify the authentication parameters that will be used with the proxy specified in the &proxy parameter. (Ex: `&proxyAuth=username:password`)
 | body | string | No |  Optional HTML markup to pass as POST body
+| customJS | string | No | This functionality is currently in beta. See docs for details: https://docs.diffbot.com/docs/en/api-analyze#custom-javascript
